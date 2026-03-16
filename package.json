@@ -1,0 +1,11 @@
+{
+  "name": "devflow-ai",
+  "version": "1.0.0",
+  "description": "DevFlow AI - AI Automation for Real Estate Developers",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
